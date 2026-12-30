@@ -1,0 +1,9 @@
+{
+  "name": "dch-s160-local",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Local provisioning and monitoring tools for the D-Link DCH-S160",
+  "engines": { "node": ">=20" },
+  "license": "MIT"
+}

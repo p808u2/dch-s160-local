@@ -1,0 +1,12 @@
+alias: Water sensor alert
+description: Notify when the water sensor detects moisture
+triggers:
+  - trigger: state
+    entity_id: binary_sensor.water_sensor
+    to: "on"
+actions:
+  - action: notify.mobile_app_your_phone
+    data:
+      title: Water detected
+      message: Check the water sensor location.
+mode: single
